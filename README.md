@@ -8,4 +8,4 @@ This repository contains the proposed methodology and framework for establishing
 - **Hypotheses:** Null and Alternative hypotheses regarding network performance improvements.
 - **Resilience Strategy:** Solutions for power instability and weather interference.
 
-You can view the full assignment details in the attached [report.pdf](report.pdf).
+You can view the full details in the attached [report.pdf](report.pdf).
